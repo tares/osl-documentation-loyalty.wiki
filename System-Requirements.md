@@ -23,7 +23,8 @@ Seluruh komponen system kompatible untuk berjalan di beberapa jenis sistem opera
    * Exposed `Port: 5432`
    * Natively running under Unix/Windows or Docker Container
 
-## Web Aplication Portal `campsys-app.war`
+## Web Aplication Portal
+   * `campsys-app.war`
    * [Apache Tomcat](http://tomcat.apache.org)
    * Version: [9.0](https://tomcat.apache.org/download-90.cgi)
    * Exposed `Port: 80/8080`
@@ -32,14 +33,16 @@ Seluruh komponen system kompatible untuk berjalan di beberapa jenis sistem opera
 ## Integration Service
 Service integrasi terbagi menjadi 2 komponen yaitu API based integration untuk pemrorsesan secara realtime, dan File based integration untuk pemrosesan secara batch sheduler.
 
-### System Integration Service `service-api.war`
+### System Integration Service
+   * `service-api.war`
    * [Apache Tomcat](http://tomcat.apache.org)
    * Version: [9.0](https://tomcat.apache.org/download-90.cgi)
    * Natively running under Unix/Windows or Docker Container
    * Exposed `Port: 8080`
    * Support `JSON` Format Message
 
-### Batch Processing Service `service-batch.war`
+### Batch Processing Service
+   * `service-batch.war`
    * [Apache Tomcat](http://tomcat.apache.org)
    * Version: [9.0](https://tomcat.apache.org/download-90.cgi)
    * Natively running under Unix/Windows or Docker Container
