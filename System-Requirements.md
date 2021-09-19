@@ -1,5 +1,3 @@
-# System Requirements
-
 Campsys3 merupakan sebuah system engine yang dibundle menjadi suatu kumpulan function Stored Procedure pada database dengan Java Spring Framework sebagai interfacenya. Oleh karena itu, seluruh logic perhitungan, pemrosesan dan penyimpanan data dilakukan pada level database, dan logic penampilan data dilakukan pada leve web application.
 
 Untuk memudahkan pengelolaan administratif dari data tersebut, engine ini menggunakan interface Web Application portal yang berbasis Java Spring framework. Dan sebagai input data yang digunakan oleh system, engine ini juga dilengkapi dengan 2 jenis metode integrasi, yang pertama adalah module service integrasi dengan metode JSon REST API dan yang kedua adalah modul service integrasi dengan file processing secara bulk. 
