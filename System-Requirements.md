@@ -11,7 +11,6 @@ Berikut adalah komponen penyusun dari system Campsys3.
 
 ***
 
-
 # Running Environment
 Seluruh komponen system kompatible untuk berjalan di beberapa jenis sistem operasi baik Unix/Windows/Mac selama aplikasi penunjang berikut dapat terinstall pada OS tersebut. Aplikasi penunjang tersebut antara lain adalah, Java Runtime Environment, PostgreSQL Database, Application Server, dn Docker Application (Optional).
 
